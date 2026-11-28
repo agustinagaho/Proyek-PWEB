@@ -1,0 +1,6 @@
+{
+    "require": {
+        "nesbot/carbon": "^3.0",
+        "dompdf/dompdf": "^3.0"
+    }
+}
